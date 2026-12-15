@@ -30,7 +30,7 @@ class insidertradingWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/insidertrading';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"ticker":{"type":"string","required":true,"minLength":1,"maxLength":6},"type":{"type":"string","required":false},"limit":{"type":"integer","required":false,"min":1,"max":25}};
+        this.validationRules = {"ticker":{"type":"string","required":true,"minLength":1,"maxLength":20},"type":{"type":"string","required":false},"limit":{"type":"integer","required":false,"min":1,"max":25}};
     }
 
     /**
