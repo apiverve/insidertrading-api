@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/insidertrading?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [ticker] (required) - Stock ticker symbol (e.g. AAPL, MSFT, ADBE) [minLength: 1, maxLength: 6]
+/// * [ticker] (required) - Stock ticker symbol (e.g. AAPL, MSFT, ADBE). A cashtag ($AAPL), exchange prefix (NASDAQ:AAPL) or .US suffix (AAPL.US) is accepted. [minLength: 1, maxLength: 20]
 /// * [type] - Filter to open-market buys or sells (buy or sell).
 /// * [limit] - Number of transactions to return (1-25). Defaults to 5. [min: 1, max: 25]
 class InsidertradingClient {
@@ -59,7 +59,7 @@ class InsidertradingClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'ticker': ValidationRule(type: 'string', required: true, minLength: 1, maxLength: 6),
+    'ticker': ValidationRule(type: 'string', required: true, minLength: 1, maxLength: 20),
     'type': ValidationRule(type: 'string', required: false),
     'limit': ValidationRule(type: 'integer', required: false, min: 1, max: 25),
   };
