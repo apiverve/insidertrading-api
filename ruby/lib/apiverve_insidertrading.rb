@@ -4,6 +4,6 @@ require_relative "apiverve_insidertrading/client"
 
 module APIVerve
   module Insidertrading
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
